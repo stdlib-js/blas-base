@@ -4,12 +4,14 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
 ### Features
 
+-   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068)
+-   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787)
 -   [`486689f`](https://github.com/stdlib-js/stdlib/commit/486689f169880dff90784e24afc6614faa502177) - add `blas/base/ndarray/strsv` [(#13084)](https://github.com/stdlib-js/stdlib/pull/13084)
 -   [`b08183c`](https://github.com/stdlib-js/stdlib/commit/b08183c98879661e7d361be6570b9123347deebb) - add `blas/base/ndarray/dtrsv` [(#13083)](https://github.com/stdlib-js/stdlib/pull/13083)
 -   [`bc0fb45`](https://github.com/stdlib-js/stdlib/commit/bc0fb45fd6cd74fa07ce8d66a5a6914965f90e04) - add `blas/base/ndarray/strmv` [(#13067)](https://github.com/stdlib-js/stdlib/pull/13067)
@@ -177,13 +179,25 @@
 
 <!-- /.bug-fixes -->
 
+<section class="breaking-changes">
+
+### BREAKING CHANGES
+
+-   [`d81ab38`](https://github.com/stdlib-js/stdlib/commit/d81ab3857c77db64ec3dc2f8fd0cea43f933fc97): use separate output arrays
+
+    -   This commit replaces a single output array with two separate output array arguments, thus more closely mirroring the underlying BLAS API. This further allows for eventually providing separate ndarray arguments for the respective quantities, which is a general pattern we are working toward.
+
+</section>
+
+<!-- /.breaking-changes -->
+
 <section class="issues">
 
 ### Closed Issues
 
-A total of 19 issues were closed in this release:
+A total of 20 issues were closed in this release:
 
-[#10285](https://github.com/stdlib-js/stdlib/issues/10285), [#10475](https://github.com/stdlib-js/stdlib/issues/10475), [#10621](https://github.com/stdlib-js/stdlib/issues/10621), [#10722](https://github.com/stdlib-js/stdlib/issues/10722), [#10980](https://github.com/stdlib-js/stdlib/issues/10980), [#11235](https://github.com/stdlib-js/stdlib/issues/11235), [#11273](https://github.com/stdlib-js/stdlib/issues/11273), [#11311](https://github.com/stdlib-js/stdlib/issues/11311), [#11452](https://github.com/stdlib-js/stdlib/issues/11452), [#11472](https://github.com/stdlib-js/stdlib/issues/11472), [#11490](https://github.com/stdlib-js/stdlib/issues/11490), [#11852](https://github.com/stdlib-js/stdlib/issues/11852), [#11958](https://github.com/stdlib-js/stdlib/issues/11958), [#12236](https://github.com/stdlib-js/stdlib/issues/12236), [#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823)
+[#10285](https://github.com/stdlib-js/stdlib/issues/10285), [#10475](https://github.com/stdlib-js/stdlib/issues/10475), [#10621](https://github.com/stdlib-js/stdlib/issues/10621), [#10722](https://github.com/stdlib-js/stdlib/issues/10722), [#10980](https://github.com/stdlib-js/stdlib/issues/10980), [#11235](https://github.com/stdlib-js/stdlib/issues/11235), [#11273](https://github.com/stdlib-js/stdlib/issues/11273), [#11311](https://github.com/stdlib-js/stdlib/issues/11311), [#11452](https://github.com/stdlib-js/stdlib/issues/11452), [#11472](https://github.com/stdlib-js/stdlib/issues/11472), [#11490](https://github.com/stdlib-js/stdlib/issues/11490), [#11852](https://github.com/stdlib-js/stdlib/issues/11852), [#11958](https://github.com/stdlib-js/stdlib/issues/11958), [#12236](https://github.com/stdlib-js/stdlib/issues/12236), [#12305](https://github.com/stdlib-js/stdlib/issues/12305), [#12548](https://github.com/stdlib-js/stdlib/issues/12548), [#12722](https://github.com/stdlib-js/stdlib/issues/12722), [#14246](https://github.com/stdlib-js/stdlib/issues/14246), [#15823](https://github.com/stdlib-js/stdlib/issues/15823), [#16737](https://github.com/stdlib-js/stdlib/issues/16737)
 
 </section>
 
@@ -195,6 +209,50 @@ A total of 19 issues were closed in this release:
 
 <details>
 
+-   [`d81ab38`](https://github.com/stdlib-js/stdlib/commit/d81ab3857c77db64ec3dc2f8fd0cea43f933fc97) - **refactor:** update `blas/base/drotg` to use separate in/out arrays [(#16954)](https://github.com/stdlib-js/stdlib/pull/16954) _(by Ujjwal Verma)_
+-   [`7fc9d0e`](https://github.com/stdlib-js/stdlib/commit/7fc9d0e8a12e8daf38bd70f92dcfac3795436213) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr2` [(#17595)](https://github.com/stdlib-js/stdlib/pull/17595) _(by Atishay Jain)_
+-   [`4242001`](https://github.com/stdlib-js/stdlib/commit/4242001a02ef0b0c2a34ab618a65490c3b4efddd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr` [(#17566)](https://github.com/stdlib-js/stdlib/pull/17566) _(by Atishay Jain)_
+-   [`11c6610`](https://github.com/stdlib-js/stdlib/commit/11c661074371279cc345949f14fa25c1e84073ca) - **chore:** clean-up [(#17562)](https://github.com/stdlib-js/stdlib/pull/17562) _(by Philipp Burckhardt)_
+-   [`9f28e84`](https://github.com/stdlib-js/stdlib/commit/9f28e840cbe5e3b6799303cf908c7e6befe4ffcf) - **docs:** update example [(#17589)](https://github.com/stdlib-js/stdlib/pull/17589) _(by stdlib-bot)_
+-   [`d7816ed`](https://github.com/stdlib-js/stdlib/commit/d7816ed8160b13dd41a33a6005d91777d47fc500) - **docs:** fix parameter name and punctuation [(#17438)](https://github.com/stdlib-js/stdlib/pull/17438) _(by Philipp Burckhardt)_
+-   [`ef4c6f5`](https://github.com/stdlib-js/stdlib/commit/ef4c6f53dba764a46be2bc58fd3cdd6a098c4cee) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strsv` [(#17486)](https://github.com/stdlib-js/stdlib/pull/17486) _(by Atishay Jain)_
+-   [`ee0e27a`](https://github.com/stdlib-js/stdlib/commit/ee0e27ad9c5317e9128a041016d93b04ff91b0fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrsv` [(#17482)](https://github.com/stdlib-js/stdlib/pull/17482) _(by Atishay Jain)_
+-   [`b6186e7`](https://github.com/stdlib-js/stdlib/commit/b6186e7c2135a559951c2897c2988a2b08807a26) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strmv` [(#17449)](https://github.com/stdlib-js/stdlib/pull/17449) _(by Atishay Jain)_
+-   [`5b7119a`](https://github.com/stdlib-js/stdlib/commit/5b7119a7060a12e2c915bd7ad32de8da32908c68) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssymv` [(#17539)](https://github.com/stdlib-js/stdlib/pull/17539) _(by Atishay Jain)_
+-   [`ab16032`](https://github.com/stdlib-js/stdlib/commit/ab160327a838a5844fca50f472fb61d085366e2c) - **docs:** update examples [(#17555)](https://github.com/stdlib-js/stdlib/pull/17555) _(by stdlib-bot)_
+-   [`b0469d5`](https://github.com/stdlib-js/stdlib/commit/b0469d5e5862fe7a0d6ff09cc7b16e5b53889d96) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemv` [(#17490)](https://github.com/stdlib-js/stdlib/pull/17490) _(by Atishay Jain)_
+-   [`10a1ca9`](https://github.com/stdlib-js/stdlib/commit/10a1ca9ffb40a72e853a9986227a8de13338c631) - **docs:** use `GenericTensor0D` in `blas/base/ndarray/gger` [(#17505)](https://github.com/stdlib-js/stdlib/pull/17505) _(by Divyansh joshi)_
+-   [`104760b`](https://github.com/stdlib-js/stdlib/commit/104760bf1c015cdb9867ad526e974499c90691f2) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dspmv` [(#17083)](https://github.com/stdlib-js/stdlib/pull/17083) _(by Aryan Sachin)_
+-   [`4704826`](https://github.com/stdlib-js/stdlib/commit/47048265f7d130f2859ef3795ec2e89c4b4c9f6c) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dspr` [(#17084)](https://github.com/stdlib-js/stdlib/pull/17084) _(by Aryan Sachin)_
+-   [`f727014`](https://github.com/stdlib-js/stdlib/commit/f7270140e08f223745d7287d05996d79d402b41a) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dgemv` [(#17082)](https://github.com/stdlib-js/stdlib/pull/17082) _(by Aryan Sachin)_
+-   [`3b07b46`](https://github.com/stdlib-js/stdlib/commit/3b07b46cdd80164c58b51ed4d8cdccb8b188dcd9) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dsyr` [(#17091)](https://github.com/stdlib-js/stdlib/pull/17091) _(by Aryan Sachin)_
+-   [`3ae1e73`](https://github.com/stdlib-js/stdlib/commit/3ae1e7356be5129a298f7afc6878100fa414fcc3) - **feat:** add `blas/base/icamax` [(#5068)](https://github.com/stdlib-js/stdlib/pull/5068) _(by Shabareesh Shetty, Athan Reines, Aman Bhansali, Kaustubh Patange)_
+-   [`d4306fe`](https://github.com/stdlib-js/stdlib/commit/d4306fefa531512b2a5cdd320814c057b9c7cefc) - **feat:** add `blas/base/izamax` [(#4787)](https://github.com/stdlib-js/stdlib/pull/4787) _(by Gururaj Gurram, Athan Reines, Shabareesh Shetty, Kaustubh Patange)_
+-   [`40b2f0e`](https://github.com/stdlib-js/stdlib/commit/40b2f0eb1b06b96766d7dff72aa118cf3bee5f1c) - **docs:** update examples [(#17389)](https://github.com/stdlib-js/stdlib/pull/17389) _(by stdlib-bot)_
+-   [`670829e`](https://github.com/stdlib-js/stdlib/commit/670829ed7daca26ed4d1b1aef0cc64fbc44450dd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dsyr2` [(#17163)](https://github.com/stdlib-js/stdlib/pull/17163) _(by Aryan Sachin, Athan Reines)_
+-   [`a5f79a5`](https://github.com/stdlib-js/stdlib/commit/a5f79a502f7d8fa76b2c83523a18eba5ba0c7f66) - **docs:** update examples [(#17324)](https://github.com/stdlib-js/stdlib/pull/17324) _(by stdlib-bot)_
+-   [`5cf75e3`](https://github.com/stdlib-js/stdlib/commit/5cf75e3d6ebd90a807f75367a312cf2c25b8085a) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrmv` [(#17197)](https://github.com/stdlib-js/stdlib/pull/17197) _(by Aryan Sachin, Athan Reines)_
+-   [`70f6240`](https://github.com/stdlib-js/stdlib/commit/70f6240c53de4e92cee530ee1977f2d87e7ff066) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gaxpy` [(#17135)](https://github.com/stdlib-js/stdlib/pull/17135) _(by Debojit Dey)_
+-   [`d57775c`](https://github.com/stdlib-js/stdlib/commit/d57775ce96b35e33e12f337d9c1031c960700875) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zaxpy` [(#17239)](https://github.com/stdlib-js/stdlib/pull/17239) _(by naman goyal)_
+-   [`ae61fb2`](https://github.com/stdlib-js/stdlib/commit/ae61fb25fb7270ac786b2627efdf27b228eb055b) - **build:** restore `{{YEAR}}` copyright substitution in `@stdlib/blas-base/wasm` build scripts [(#14421)](https://github.com/stdlib-js/stdlib/pull/14421) _(by Philipp Burckhardt)_
+-   [`9fd7141`](https://github.com/stdlib-js/stdlib/commit/9fd7141c904885b962e0d56d5521b1e2e1ac4b5e) - **refactor:** use `constants/float32/nan` in `blas/base/scabs1` [(#17267)](https://github.com/stdlib-js/stdlib/pull/17267) _(by AP2203)_
+-   [`4118ff5`](https://github.com/stdlib-js/stdlib/commit/4118ff52e61c88bf6fa0259d8fde3f84853690cf) - **refactor:** use `constants/float64/nan` in `blas/base/dcabs1` [(#17076)](https://github.com/stdlib-js/stdlib/pull/17076) _(by Arnav Arya, Philipp Burckhardt)_
+-   [`a11b7cf`](https://github.com/stdlib-js/stdlib/commit/a11b7cf86301559ec2e7490867756e2975820c7d) - **docs:** update examples [(#16967)](https://github.com/stdlib-js/stdlib/pull/16967) _(by stdlib-bot)_
+-   [`7414cd8`](https://github.com/stdlib-js/stdlib/commit/7414cd8eb359546ccd2c761c4683e06afda24a80) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/cgemv` [(#16935)](https://github.com/stdlib-js/stdlib/pull/16935) _(by Devansh Patel)_
+-   [`bf437fe`](https://github.com/stdlib-js/stdlib/commit/bf437fee3a98dbf33ecf0b5f38c84f4978467adb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dgemm` [(#16793)](https://github.com/stdlib-js/stdlib/pull/16793) _(by Aditya Kumar)_
+-   [`015cff0`](https://github.com/stdlib-js/stdlib/commit/015cff0282ee088335da3f72468a7898f7266a0a) - **docs:** update examples [(#16914)](https://github.com/stdlib-js/stdlib/pull/16914) _(by stdlib-bot)_
+-   [`df9642b`](https://github.com/stdlib-js/stdlib/commit/df9642b7e8b43742d2ece29272581aae9750c931) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zscal` [(#16782)](https://github.com/stdlib-js/stdlib/pull/16782) _(by Chirag Anand, Athan Reines)_
+-   [`548ec92`](https://github.com/stdlib-js/stdlib/commit/548ec92342c05eb797689c77df55600e3e80fbaa) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/sscal` [(#16792)](https://github.com/stdlib-js/stdlib/pull/16792) _(by Aryan Sachin)_
+-   [`c757280`](https://github.com/stdlib-js/stdlib/commit/c757280256e9678d2fe7577faa8fcdc7346e2d67) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dscal` [(#16772)](https://github.com/stdlib-js/stdlib/pull/16772) _(by Aditya Kumar)_
+-   [`4ae55e3`](https://github.com/stdlib-js/stdlib/commit/4ae55e33168e9eabdfba391fd6e7126790a19c29) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/csscal` [(#16805)](https://github.com/stdlib-js/stdlib/pull/16805) _(by Aryan Sachin)_
+-   [`4e1cf6d`](https://github.com/stdlib-js/stdlib/commit/4e1cf6df46416a1320baebdf7d8648cf93ae359e) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dger` [(#16810)](https://github.com/stdlib-js/stdlib/pull/16810) _(by Aryan Sachin)_
+-   [`56687b1`](https://github.com/stdlib-js/stdlib/commit/56687b1e25b8d509d1c842aa825fbd2f8cff2f87) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/sger` [(#16848)](https://github.com/stdlib-js/stdlib/pull/16848) _(by Aryan Sachin)_
+-   [`c0a39d4`](https://github.com/stdlib-js/stdlib/commit/c0a39d4c6e248ebc4156bc35c1920d634fcfd89e) - **docs:** update example [(#16775)](https://github.com/stdlib-js/stdlib/pull/16775) _(by stdlib-bot)_
+-   [`b64fd0c`](https://github.com/stdlib-js/stdlib/commit/b64fd0cc2749bd6937d9ce55ec4555bad1d41e68) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/cscal` [(#16771)](https://github.com/stdlib-js/stdlib/pull/16771) _(by Aditya Kumar, Athan Reines)_
+-   [`aab3c9f`](https://github.com/stdlib-js/stdlib/commit/aab3c9f3270365ef2d295a28225a20c594c190b7) - **chore:** fix JavaScript lint errors [(#16742)](https://github.com/stdlib-js/stdlib/pull/16742) _(by Shresth Singh, Athan Reines)_
+-   [`f98891e`](https://github.com/stdlib-js/stdlib/commit/f98891eb50b5c920565d17bb691f4a0c554d35e0) - **docs:** update example [(#16739)](https://github.com/stdlib-js/stdlib/pull/16739) _(by stdlib-bot)_
+-   [`cfa305a`](https://github.com/stdlib-js/stdlib/commit/cfa305aa5f88243f59c57286bb6c28845b0355eb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/caxpy` [(#16725)](https://github.com/stdlib-js/stdlib/pull/16725) _(by Devansh Patel)_
+-   [`5506660`](https://github.com/stdlib-js/stdlib/commit/550666096f34c73f90f4bf86139935e4214fe421) - **docs:** update examples [(#16701)](https://github.com/stdlib-js/stdlib/pull/16701) _(by stdlib-bot)_
 -   [`9632366`](https://github.com/stdlib-js/stdlib/commit/9632366c1c13dd29dc05adbf95ddf087831267fc) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/saxpy` [(#16689)](https://github.com/stdlib-js/stdlib/pull/16689) _(by Kartik)_
 -   [`244943b`](https://github.com/stdlib-js/stdlib/commit/244943b5ceee37a616ba46abe63c4c9fa6d3efb8) - **docs:** update example [(#16667)](https://github.com/stdlib-js/stdlib/pull/16667) _(by stdlib-bot)_
 -   [`26fa691`](https://github.com/stdlib-js/stdlib/commit/26fa6916a2ae71caef014304bcdf9dd8fa7e4fa2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/daxpy` [(#16661)](https://github.com/stdlib-js/stdlib/pull/16661) _(by Kartik)_
@@ -650,15 +708,25 @@ A total of 19 issues were closed in this release:
 
 ### Contributors
 
-A total of 31 people contributed to this release. Thank you to the following contributors:
+A total of 44 people contributed to this release. Thank you to the following contributors:
 
+-   AP2203
+-   Aditya Kumar
+-   Aman Bhansali
+-   Arnav Arya
+-   Aryan Sachin
 -   Aryan kumar
 -   Athan Reines
+-   Atishay Jain
 -   Bhargav Dabhade
 -   Bhumika Sudarshani
+-   Chirag Anand
 -   Clinton Phillips
+-   Debojit Dey
+-   Devansh Patel
 -   Dhruvan Gnanadhandayuthapani
 -   Divit Jain
+-   Divyansh joshi
 -   Guneet Gill
 -   Gururaj Gurram
 -   Kamal Singh Rautela
@@ -676,11 +744,14 @@ A total of 31 people contributed to this release. Thank you to the following con
 -   Prashant Kumar Yadav
 -   Rayan Salhab
 -   Shabareesh Shetty
+-   Shresth Singh
 -   Shubham
 -   Suyog
+-   Ujjwal Verma
 -   anee3
 -   lakshmisravya123
 -   mantrapatel05
+-   naman goyal
 -   pragyan shankar
 -   titanniya542-spec
 
